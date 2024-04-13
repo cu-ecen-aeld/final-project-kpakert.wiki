@@ -40,7 +40,7 @@ N/A
 
 # New Content
 * Building custom image for Raspberry Pi using
-* I2C driver
+* I2C Communication
 * IOT interface
 * LCD control (stretch)
 
