@@ -59,5 +59,5 @@ Interface code will be hosted at TBD
 # Team project members:
 Karl Akert - Solo project
 
-Schedule Page
+# Schedule Page
 [Project Schedule](https://github.com/users/kpakert/projects/1/views/1)
