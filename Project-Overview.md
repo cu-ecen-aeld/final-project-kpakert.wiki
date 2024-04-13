@@ -48,7 +48,6 @@ N/A
 [yocto base project](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki) and AESDCHAR/AESDSOCKET for initial payload
 
 # Source Code Organization
-TBD: Modify the content below:
 
 Yocto Repository will be hosted at [Yocto Project](https://github.com/cu-ecen-aeld/final-project-kpakert)
 
