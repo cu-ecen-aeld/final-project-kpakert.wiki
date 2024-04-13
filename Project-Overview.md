@@ -3,11 +3,11 @@ This project will setup a remote home air quality monitor. It will use a raspber
 
 
 ## Motivation
-The motivation of this project is to expand my understanding of setting up a yocto linux build. Additionally having a home air quality sensor has been one of my interests for home automation. I also want to setup a linux driver for spi or i2c so want a sensor that supports one of those protocols.
+The motivation of this project is to expand my understanding of setting up a yocto linux build. Additionally having a home air quality sensor has been one of my interests for home automation. I also want to setup a linux driver for SPI or I2C so want a sensor that supports one of those protocols. EDIT: Selected device is I2C
 
 ## Goals
 * Develop a raspberry pi image using yocto
-* Create driver to communicate to air quality sensor
+* Use I2C to communicate to air quality sensor
 * Use sockets in order to utilize remote monitoring of sensor
 
 ## Stretch goals
@@ -25,7 +25,7 @@ Yocto
 
 # Hardware Platform
 * Raspberry Pi 4 
-* Home air quality sensor TBD
+* PMSA003I Air Quality Sensor Unit
 * LCD Screen (stretch)
 * buttons (stretch)
 
@@ -40,7 +40,7 @@ N/A
 
 # New Content
 * Building custom image for Raspberry Pi using
-* SPI/i2c driver
+* I2C driver
 * IOT interface
 * LCD control (stretch)
 
@@ -61,3 +61,9 @@ Karl Akert - Solo project
 
 # Schedule Page
 [Project Schedule](https://github.com/users/kpakert/projects/1/views/1)
+
+# Sprint Edits/Summary
+
+## Sprint 1
+* Successfully got a raspberry pi 4 SD card image created using Yocto Poky
+* Picked out the PMSA003I air quality sensor, updating relevant sections above as it is an I2C device
