@@ -16,6 +16,9 @@ The motivation of this project is to expand my understanding of setting up a yoc
 * Setup buttons for local control
 
 ## Diagram
+![image](https://github.com/cu-ecen-aeld/final-project-kpakert/assets/1631339/a2e91a8b-441b-4bda-a732-ab55e510c738)
+
+
 
 # Target Build System
 Yocto
