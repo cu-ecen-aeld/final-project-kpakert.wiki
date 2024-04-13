@@ -52,7 +52,7 @@ TBD: Modify the content below:
 
 Yocto Repository will be hosted at [Yocto Project](https://github.com/cu-ecen-aeld/final-project-kpakert)
 
-Air quality code will be hosted at [TBD]
+Air quality code will be hosted at [App Code Project](https://github.com/kpakert/embedded-linux-final-project-kpakert)
 
 Interface code will be hosted at TBD
 
@@ -60,4 +60,4 @@ Interface code will be hosted at TBD
 Karl Akert - Solo project
 
 Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/users/kpakert/projects/1/views/1)
