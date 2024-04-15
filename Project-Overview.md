@@ -1,9 +1,9 @@
 # Overview
-This project will setup a remote home air quality monitor. It will use a raspberry pi connected to a spi or i2c air quality sensor and report values to a remote server. Some stretch goals will be to use MQTT/AWS to make the web interface disconnected. An additional stretch goal is to add and LCD and buttons to the raspberry pi setup in order to enable local monitoring as well.
+This project will setup a remote home air quality monitor. It will use a raspberry pi connected to a ~~spi or~~ i2c air quality sensor and report values to a remote server. Some stretch goals will be to use MQTT/AWS to make the web interface disconnected. An additional stretch goal is to add and LCD and buttons to the raspberry pi setup in order to enable local monitoring as well.
 
 
 ## Motivation
-The motivation of this project is to expand my understanding of setting up a yocto linux build. Additionally having a home air quality sensor has been one of my interests for home automation. I also want to setup a linux driver for SPI or I2C so want a sensor that supports one of those protocols. EDIT: Selected device is I2C
+The motivation of this project is to expand my understanding of setting up a yocto linux build. Additionally having a home air quality sensor has been one of my interests for home automation. I also want to setup a linux driver for ~~SPI or~~ I2C so want a sensor that supports one of those protocols. EDIT: Selected device is I2C
 
 ## Goals
 * Develop a raspberry pi image using yocto
@@ -35,8 +35,9 @@ N/A
 
 # Previously Discussed Content
 * Yocto base
-* AESDCHAR
-* AESDSOCKET
+* ~~AESDCHAR~~ Removed from scope
+* ~~AESDSOCKET~~ Removed from scope
+* Embedded UI Course Project (not currently in a public repository, may create a repo to link here)
 
 # New Content
 * Building custom image for Raspberry Pi using
@@ -53,7 +54,7 @@ Yocto Repository will be hosted at [Yocto Project](https://github.com/cu-ecen-ae
 
 Air quality code will be hosted at [App Code Project](https://github.com/kpakert/embedded-linux-final-project-kpakert)
 
-Interface code will be hosted at TBD
+~~Interface code will be hosted at TBD~~ Determined interface code will be in a shared repo with the app code
 
 # Team project members:
 Karl Akert - Solo project
@@ -66,3 +67,9 @@ Karl Akert - Solo project
 ## Sprint 1
 * Successfully got a raspberry pi 4 SD card image created using Yocto Poky
 * Picked out the PMSA003I air quality sensor, updating relevant sections above as it is an I2C device
+
+## Sprint 2
+* Enabled Wifi on the raspberry pi image, currently still running on ethernet
+* Enabled I2C on the RPI and was able to read values from the actual sensor
+* Determined how I plan to make the application image and display values from the sensor using Python, so planned sprint 3 to include setting up the python environment and brought MQTT in scope.
+* Determined I will not be using previous project code from this class, but will be referencing project code from the Embedded UI class I took previously. Will update those references in the next sprint.
