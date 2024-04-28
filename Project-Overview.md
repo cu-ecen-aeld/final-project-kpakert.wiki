@@ -31,13 +31,22 @@ Yocto
 
 
 # Open Source Projects Used
-N/A
+* https://circuitpython.org/
+* sensor library https://github.com/adafruit/Adafruit_CircuitPython_PM25
+  * required packages
+  * https://github.com/adafruit/Adafruit_Blinka
+  * https://github.com/adafruit/Adafruit_CircuitPython_BusDevice
+* Helpful guides:
+  * https://learn.adafruit.com/pmsa003i?view=all#python-circuitpython
+  * https://blog.scphillips.com/posts/2013/07/getting-a-python-script-to-run-in-the-background-as-a-service-on-boot/
+
+
 
 # Previously Discussed Content
 * Yocto base
 * ~~AESDCHAR~~ Removed from scope
 * ~~AESDSOCKET~~ Removed from scope
-* Embedded UI Course Project (not currently in a public repository, may create a repo to link here)
+* ~~Embedded UI Course Project (not currently in a public repository, may create a repo to link here)~~ removed from scope
 
 # New Content
 * Building custom image for Raspberry Pi using
@@ -73,3 +82,9 @@ Karl Akert - Solo project
 * Enabled I2C on the RPI and was able to read values from the actual sensor
 * Determined how I plan to make the application image and display values from the sensor using Python, so planned sprint 3 to include setting up the python environment and brought MQTT in scope.
 * Determined I will not be using previous project code from this class, but will be referencing project code from the Embedded UI class I took previously. Will update those references in the next sprint.
+
+## Sprint 3
+* Overall getting circtuitpython going was a bigger challenge than expected, ran into a dependency issue with libgpiod for the blinka package. Basically it expected version 1.x.x, but version 2.x.x was being built and the provided recipe did not have any version requirements on it. Being new to this it took me more time to troubleshoot than I would like
+* updating reference to circuitpython and related packages for opensource code
+* adding some used guides/code
+* in the end networking was removed (updated above) and it is currently just reading the log file through ssh to the RPi
