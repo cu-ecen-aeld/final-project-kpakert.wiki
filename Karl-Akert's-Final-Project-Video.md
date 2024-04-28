@@ -2,7 +2,7 @@
 This page provides an overview of Karl Akert's contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See [Video Link](https://youtu.be/1aFXl1cDrG8)
 
 The video demonstrates:
 
@@ -13,11 +13,11 @@ The video demonstrates:
 ## Challenges
 My most difficult challenge when implementing this project were:
 
-* Challenge 1
-* Challenge 2
+* Integrating the circtuitpython recipes into my build, libgpiod dependencies
+* Setting up the proper service script
 
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-* Lesson 1
-* Lesson 2
+* I feel like maybe if I went a little slower maybe I could have resolved my issues sooner
+* Sometimes opensource libraries need edits, I may follow up and try to make a contribution to the adafruit-blinka recipe so someone else doesn't run into my issue.
